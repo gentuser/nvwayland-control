@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=NVWayland Control
+GenericName=GPU Control
+Exec=nvwayland-control
+Icon=nvwayland-control
+Categories=Settings;HardwareSettings;
+Terminal=false
+X-KDE-GlobalAccelConflictHandling=Ignore
+Comment=Control NVIDIA GPU settings on KDE Wayland

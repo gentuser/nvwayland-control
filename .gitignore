@@ -1,0 +1,22 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+
+# Compiled Qt translation binaries (generated from .ts)
+*.qm
+
+# IDE / Editor
+.vscode/
+.idea/
+.cache/
+*.user
+*.user.*
+compile_commands.json
+
+# OS / temp
+.DS_Store
+*~
+*.swp
+*.bak
