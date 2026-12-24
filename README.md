@@ -21,7 +21,7 @@ On Wayland, `nvidia-settings` loses most of its control and PowerMizer capabilit
 
 ### Power & Cooling
 - **Custom Fan Curve Editor** (interactive graphical curve + synchronized sliders/spinboxes).
-- Native KDE look & feel (`QPalette`, no hardcoded neon themes).
+- Native KDE look & feel (`QPalette`).
 - Presets (`Quiet`, `Balanced`, `Aggressive`, `Custom`), drag & drop points, double-click to add, right-click to remove.
 - Linear interpolation with configurable hysteresis and update interval.
 - Multi-fan control (`setFanSpeedPercent` and `resetFanToAuto` apply across all detected fan indices).
